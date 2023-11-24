@@ -10,9 +10,11 @@ Sprint 1 Day 1 Date: 20/11/2023
 
 > Definition of Users Stories
 
-> Disponer UML
+> UML
 
-> 
+> Create Gmail count 
+
+> Definition final object of Project
 
 
 

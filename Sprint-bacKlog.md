@@ -1,9 +1,30 @@
 Sprint 1 - Semana 1
 
+
+***
+
 Sprint 1 Goal : Configuración inicial y Diseño básico Objetivos: Planificación del proyecto, identificación de los roles y responsabilidades del equipo. Creación de historias de usuario iniciales. Configuración del entorno de desarrollo y marketing.vd
+
+Tareas:
+
+Definición de todas las tareas a realizar, las identificamos como Sprint 0
+
+Distributing team roles
+
+Analyzing existing WebSittings
+
+Definition of Users Stories
+
+UML
+
+Create Gmail count
+
+Definition final object of Project
 
 Distr
 
+
+***
 
 Sprint 2 - Semana 2
 

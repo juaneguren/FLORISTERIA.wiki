@@ -1,4 +1,21 @@
 
+
+***
+Product Goal
+
+
+
+***
+
+User history
+
+
+
+***
+
+tareas
+
+
 ***
 Sprint 1 Day 1 Date: 20/11/2023
 

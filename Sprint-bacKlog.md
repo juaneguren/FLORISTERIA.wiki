@@ -7,21 +7,21 @@ Sprint 1 Goal : Configuración inicial y Diseño básico Objetivos: Planificaci�
 
 Tareas:
 
-Definición de todas las tareas a realizar, las identificamos como Sprint 0
+Definición de todas las tareas a realizar, las identificamos como Sprint 0 
 
 Distributing team roles
 
 Crear Prototipo La WEB / Olga
 
-Analyzing existing WebSittings
+Analyzing existing WebSittings / Oscar
 
-Definition of Users Stories
+Definition of Users Stories /Joan
 
-UML
+UML / Olga
 
-Create Gmail count
+Create Gmail count /Oscar
 
-Definition final object of Project
+Definition final object of Project /Joan
 
 Crear cuentas en Redes Sociales / Oscar
 

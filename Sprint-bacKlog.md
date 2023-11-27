@@ -21,7 +21,7 @@ Create Gmail count
 
 Definition final object of Project
 
-Distr
+Crear cuentas en Redes Sociales / Oscar
 
 
 ***

@@ -84,6 +84,8 @@ Criterios de aceptación: Debería haber una opción en el panel de administraci
 
 Distributing team roles
 
+https://github.com/juaneguren/FLORISTERIA/issues/2
+
 Analyzing existing WebSittings
 
 Definition of Users Stories

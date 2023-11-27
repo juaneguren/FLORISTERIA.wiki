@@ -107,6 +107,7 @@ Definition final object of Project
 https://github.com/juaneguren/FLORISTERIA/issues/1
 
 Marketing (instagram, NewsLetter...)
+
 https://github.com/juaneguren/FLORISTERIA/issues/8
 
 Costes Dominio
@@ -114,9 +115,9 @@ Costes Dominio
 https://github.com/juaneguren/FLORISTERIA/issues/9
 
 ***
-Sprint 1 Day 1 Date: 20/11/2023
+Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
-* Definición de todas las tareas a realizar, las identificamos como Sprint 0
+* Definición de todas las tareas a realizar, las identificamos como Sprint 0 y Sprint 1
 
 > Distributing team roles
 
@@ -130,20 +131,20 @@ Sprint 1 Day 1 Date: 20/11/2023
 
 > Definition final object of Project
 
-
-
-
-***
-
-Sprint 1 Day 2 Date: 21/11/2023
+Costes Dominio
 
 
 ***
-Sprint 1 Day 3 Date: 22/11/2023
+
+Sprint 2 week 2 Date: 27/11/2023 to 01/12/2023
 
 
 ***
-Sprint 1 Day 4 Date: 23/11/2023
+Sprint 3 week 3 Date: 04/12/2023 to 05/12/2023
+
+
+***
+Sprint 1 week4 Date: 11/12/2023 to 13/12/2023
 
 
 ***

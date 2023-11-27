@@ -125,6 +125,8 @@ https://github.com/juaneguren/FLORISTERIA/issues/6
 
 > Distributing team roles
 
+
+
 > Analyzing existing WebSittings
 
 > Definition of Users Stories

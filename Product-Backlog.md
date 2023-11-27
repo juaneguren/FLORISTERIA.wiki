@@ -3,8 +3,7 @@
 ***
 ## Product Goal: 
 
-Empezamos por crear una web / posicion....ya veremos...amplair a Instagram/news letter...market place
-
+crear una web Shopping de una Floristeria  / SEO ...
 
 
 ***

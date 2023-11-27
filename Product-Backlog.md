@@ -88,16 +88,30 @@ https://github.com/juaneguren/FLORISTERIA/issues/2
 
 Analyzing existing WebSittings
 
+https://github.com/juaneguren/FLORISTERIA/issues/3
+
 Definition of Users Stories
+
+https://github.com/juaneguren/FLORISTERIA/issues/4
 
 UML
 
+https://github.com/juaneguren/FLORISTERIA/issues/7
+
 Create Gmail count 
+
+https://github.com/juaneguren/FLORISTERIA/issues/5
 
 Definition final object of Project
 
+https://github.com/juaneguren/FLORISTERIA/issues/1
 
+Marketing (instagram, NewsLetter...)
+https://github.com/juaneguren/FLORISTERIA/issues/8
 
+Costes Dominio
+
+https://github.com/juaneguren/FLORISTERIA/issues/9
 
 ***
 Sprint 1 Day 1 Date: 20/11/2023

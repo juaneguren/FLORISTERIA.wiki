@@ -135,6 +135,10 @@ Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
 > Marketing
 
+> Prototipe WEB
+
+https://github.com/juaneguren/FLORISTERIA/issues/6
+
 
 ***
 

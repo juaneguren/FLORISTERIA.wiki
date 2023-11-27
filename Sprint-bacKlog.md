@@ -11,6 +11,8 @@ Definición de todas las tareas a realizar, las identificamos como Sprint 0
 
 Distributing team roles
 
+Crear Prototipo La WEB / Olga
+
 Analyzing existing WebSittings
 
 Definition of Users Stories

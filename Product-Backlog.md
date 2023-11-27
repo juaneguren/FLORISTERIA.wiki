@@ -149,7 +149,11 @@ https://github.com/juaneguren/FLORISTERIA/issues/6
 
 > Estudy Deploy FrontEnd
 
+https://github.com/juaneguren/FLORISTERIA/issues/11
+
 > Estudy Deploy BackEnd
+
+https://github.com/juaneguren/FLORISTERIA/issues/12
 
 
 ***

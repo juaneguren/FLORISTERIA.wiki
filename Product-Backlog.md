@@ -83,17 +83,18 @@ Criterios de aceptación: Debería haber una opción en el panel de administraci
 
  Definición de todas las tareas a realizar, las identificamos como Sprint 0
 
-> Distributing team roles
+Distributing team roles
 
-> Analyzing existing WebSittings
+Analyzing existing WebSittings
 
-> Definition of Users Stories
+Definition of Users Stories
 
-> UML
+UML
 
-> Create Gmail count 
+Create Gmail count 
 
-> Definition final object of Project
+Definition final object of Project
+
 
 
 

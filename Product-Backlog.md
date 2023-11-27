@@ -114,6 +114,10 @@ Costes Dominio
 
 https://github.com/juaneguren/FLORISTERIA/issues/9
 
+> Prototipe WEB
+
+https://github.com/juaneguren/FLORISTERIA/issues/6
+
 ***
 Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
@@ -137,7 +141,6 @@ Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
 > Prototipe WEB
 
-https://github.com/juaneguren/FLORISTERIA/issues/6
 
 
 ***

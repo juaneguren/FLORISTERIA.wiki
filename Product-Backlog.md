@@ -147,13 +147,17 @@ https://github.com/juaneguren/FLORISTERIA/issues/6
 
 ## Sprint 2 week 2 Date: 27/11/2023 to 01/12/2023
 
-> Estudio Deploy FrontEnd
+> Estudy Deploy FrontEnd
 
-> Estudio Deploy BackEnd
+> Estudy Deploy BackEnd
 
 
 ***
 ## Sprint 3 week 3 Date: 04/12/2023 to 05/12/2023
+
+> Estudy Security
+
+https://github.com/juaneguren/FLORISTERIA/issues/12
 
 
 ***

@@ -147,7 +147,9 @@ Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
 Sprint 2 week 2 Date: 27/11/2023 to 01/12/2023
 
+> Estudio Deploy FrontEnd
 
+> Estudio Deploy BackEnd
 
 
 ***

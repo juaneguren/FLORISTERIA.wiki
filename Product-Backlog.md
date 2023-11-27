@@ -131,7 +131,9 @@ Sprint 1 week 1 Date: 20/11/2023 to 24/11/2023
 
 > Definition final object of Project
 
-Costes Dominio
+> Costes Dominio
+
+> Marketing
 
 
 ***

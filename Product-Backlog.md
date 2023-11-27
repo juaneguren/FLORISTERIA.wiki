@@ -1,13 +1,15 @@
 
 
 ***
-Product Goal: Empezamos por crear una web / posicion....ya veremos...amplair a Instagram/news letter...market place
+## Product Goal: 
+
+Empezamos por crear una web / posicion....ya veremos...amplair a Instagram/news letter...market place
 
 
 
 ***
 
-User history: 
+## User history: 
 Como visitante, quiero navegar fácilmente por el sitio web de la floristería para encontrar el ramo perfecto para cualquier ocasión, así puedo tomar decisiones de compra rápidas.
 Criterios de aceptación: El sitio web debe tener un menú de navegación claro e intuitivo con categorías como "Ocasiones", "Tipos de Flores" y "Más Vendidos".
 
@@ -77,8 +79,22 @@ Criterios de aceptación: Debería haber una opción en el panel de administraci
 
 
 ***
+## Tareas:
 
-tareas
+ Definición de todas las tareas a realizar, las identificamos como Sprint 0
+
+> Distributing team roles
+
+> Analyzing existing WebSittings
+
+> Definition of Users Stories
+
+> UML
+
+> Create Gmail count 
+
+> Definition final object of Project
+
 
 
 ***

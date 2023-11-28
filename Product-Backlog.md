@@ -157,6 +157,10 @@ https://github.com/juaneguren/FLORISTERIA/issues/11
 
 https://github.com/juaneguren/FLORISTERIA/issues/12
 
+> Definition of Done
+
+https://github.com/juaneguren/FLORISTERIA/issues/13
+
 
 ***
 ## Sprint 3 week 3 Date: 04/12/2023 to 05/12/2023
@@ -166,9 +170,6 @@ https://github.com/juaneguren/FLORISTERIA/issues/12
 https://github.com/juaneguren/FLORISTERIA/issues/12
 
 
-> Definition of Done
-
-https://github.com/juaneguren/FLORISTERIA/issues/13
 
 
 ***

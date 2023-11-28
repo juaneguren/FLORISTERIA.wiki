@@ -155,7 +155,7 @@ https://github.com/juaneguren/FLORISTERIA/issues/11
 
 > Estudy Deploy BackEnd
 
-https://github.com/juaneguren/FLORISTERIA/issues/12
+https://github.com/juaneguren/FLORISTERIA/issues/10
 
 > Definition of Done
 

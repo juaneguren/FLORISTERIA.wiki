@@ -169,8 +169,21 @@ https://github.com/juaneguren/FLORISTERIA/issues/13
 
 https://github.com/juaneguren/FLORISTERIA/issues/12
 
+> Estudy Security
 
+https://github.com/juaneguren/FLORISTERIA/issues/12
 
+> Revisisión Historias Ususario Cliente
+
+https://github.com/juaneguren/FLORISTERIA/issues/16
+
+> Revisisión Historias Ususario Publico
+
+https://github.com/juaneguren/FLORISTERIA/issues/17
+
+> Revisisión Historias Ususario Adm
+
+https://github.com/juaneguren/FLORISTERIA/issues/18
 
 ***
 ## Sprint 1 week4 Date: 11/12/2023 to 13/12/2023

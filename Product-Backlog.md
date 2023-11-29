@@ -175,11 +175,11 @@ https://github.com/juaneguren/FLORISTERIA/issues/16
 
 > Revisisión Historias Ususario Publico
 
-https://github.com/juaneguren/FLORISTERIA/issues/17
+https://github.com/juaneguren/FLORISTERIA/issues/15
 
 > Revisisión Historias Ususario Adm
 
-https://github.com/juaneguren/FLORISTERIA/issues/18
+https://github.com/juaneguren/FLORISTERIA/issues/14
 
 ***
 ## Sprint 4 week4 Date: 11/12/2023 to 13/12/2023

@@ -169,10 +169,6 @@ https://github.com/juaneguren/FLORISTERIA/issues/13
 
 https://github.com/juaneguren/FLORISTERIA/issues/12
 
-> Estudy Security
-
-https://github.com/juaneguren/FLORISTERIA/issues/12
-
 > Revisisión Historias Ususario Cliente
 
 https://github.com/juaneguren/FLORISTERIA/issues/16

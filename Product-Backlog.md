@@ -182,7 +182,7 @@ https://github.com/juaneguren/FLORISTERIA/issues/17
 https://github.com/juaneguren/FLORISTERIA/issues/18
 
 ***
-## Sprint 1 week4 Date: 11/12/2023 to 13/12/2023
+## Sprint 4 week4 Date: 11/12/2023 to 13/12/2023
 
 
 ***

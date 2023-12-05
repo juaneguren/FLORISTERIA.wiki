@@ -1,1 +1,1 @@
-2023 - Todos los derechos reservados
+2023 - Todos los derechos reservados :)

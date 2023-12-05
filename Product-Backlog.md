@@ -181,6 +181,10 @@ https://github.com/juaneguren/FLORISTERIA/issues/15
 
 https://github.com/juaneguren/FLORISTERIA/issues/14
 
+> Estudio Posicionamiento SEO
+
+https://github.com/juaneguren/FLORISTERIA/issues/17
+
 ***
 ## Sprint 4 week4 Date: 11/12/2023 to 13/12/2023
 

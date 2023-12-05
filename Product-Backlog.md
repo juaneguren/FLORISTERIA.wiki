@@ -188,5 +188,8 @@ https://github.com/juaneguren/FLORISTERIA/issues/17
 ***
 ## Sprint 4 week4 Date: 11/12/2023 to 13/12/2023
 
+Recopilación costes del proyecto
+
+https://github.com/juaneguren/FLORISTERIA/issues/18
 
 ***
